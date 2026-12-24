@@ -4,9 +4,9 @@ format = "simoder.authoring"
 [metadata]
 id = "simoder.skip_intro"
 name = "Skip Intro"
-version = "1.0.0"
+version = "1.1.0"
 author = "Simoder"
-description = "Automatically and unconditionally skips the SimCity startup intro movie."
+description = "Automatically skips the SimCity startup intro using Simoder-Base's intro.skip UI action."
 
 [scripts]
 language = "luau"
